@@ -1,7 +1,7 @@
 Brief project description goes here.
 
 
-## `/` Main
+## `/`: Main
 - `generate.go`: Script to generate necessary code.
 - `go.mod` and `go.sum`: Define the module's dependencies.
 - `main.go`: The entry point for the service.
