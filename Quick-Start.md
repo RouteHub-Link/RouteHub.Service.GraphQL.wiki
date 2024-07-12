@@ -1,9 +1,9 @@
-## Requirement's.
+## Requirements
 - GO
 - Docker
 - [DomainUtils](https://github.com/RouteHub-Link/DomainUtils)
 
-## Starting
+## Run
 
 ### Host Domain Utility Asynq Task Manager & API
 ```shell
