@@ -2,6 +2,7 @@
 - GO
 - Docker
 - [DomainUtils](https://github.com/RouteHub-Link/DomainUtils)
+- Some knowledge about GraphQL and [gqlgen](github.com/99designs/gqlgen)
 
 ## Run
 
